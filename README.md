@@ -60,7 +60,7 @@ Click the image below to watch a full video demonstration of the application's f
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repo-url>
+    git clone https://github.com/NasiraRiaz/FloodGuard
     cd FloodGuard/backend
     ```
 2.  **Create and activate a virtual environment:**
